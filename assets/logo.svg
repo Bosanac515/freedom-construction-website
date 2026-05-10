@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Freedom Construction — minimal house outline mark.
+  Peaked roof + walls + base, no door/windows.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <path d="M 8 52 L 8 30 L 32 12 L 56 30 L 56 52 Z"
+        stroke="#c14d2e"
+        stroke-width="3.5"
+        stroke-linejoin="round"
+        stroke-linecap="round" />
+</svg>
