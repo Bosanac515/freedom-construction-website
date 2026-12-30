@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com https://formspree.io; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Freedom Construction Iowa | Roofing, Siding, Decks & Custom Builds — Ankeny, IA</title>
   <meta name="description" content="Freedom Construction Inc. — roofing, siding, decks, exteriors, custom new builds, and home remodels across Ankeny and the greater Des Moines area. Family-owned since 1995." />
@@ -35,7 +35,6 @@
     "url": "https://freedomconstructioniowa.net",
     "logo": "https://freedomconstructioniowa.net/assets/logo.svg",
     "telephone": "+15158655270",
-    "email": "info@freedomconstructioniowa.net",
     "description": "Family-owned general contractor specializing in roofing, siding, decks and exteriors, custom new construction, and home remodels in Ankeny and the greater Des Moines area.",
     "address": {
       "@type": "PostalAddress",
@@ -501,10 +500,7 @@
       background: linear-gradient(135deg, var(--charcoal) 0%, var(--slate) 100%);
       color: white;
     }
-    .contact-inner {
-      max-width: 1200px; margin: 0 auto;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: start;
-    }
+    .contact-inner { max-width: 640px; margin: 0 auto; }
     .contact-left h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 700; color: white; line-height: 1.2; margin-bottom: 18px; }
     .contact-left h2 em { color: var(--gold); font-style: italic; }
     .contact-left p { color: rgba(255,255,255,0.65); font-size: 1rem; margin-bottom: 36px; }
@@ -519,38 +515,6 @@
       font-size: 1.15rem; flex-shrink: 0;
     }
 
-    .contact-form-wrap {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 12px; padding: 36px;
-    }
-    .contact-form-wrap h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; color: white; margin-bottom: 6px; }
-    .contact-form-wrap > p { font-size: 0.88rem; color: rgba(255,255,255,0.55); margin-bottom: 26px; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .form-group { display: flex; flex-direction: column; gap: 7px; margin-bottom: 14px; }
-    .form-group label { font-size: 0.78rem; font-weight: 600; color: rgba(255,255,255,0.7); }
-    .form-group input, .form-group textarea {
-      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
-      border-radius: 6px; padding: 12px 16px; color: white;
-      font-size: 1rem; font-family: 'Inter', sans-serif;
-      transition: border-color 0.2s, background 0.2s; outline: none; width: 100%;
-    }
-    .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,255,255,0.3); }
-    .form-group input:focus, .form-group textarea:focus { border-color: var(--rust); background: rgba(255,255,255,0.12); }
-    .form-group textarea { resize: vertical; min-height: 130px; }
-    .form-submit {
-      width: 100%; background: var(--rust); color: white; border: none;
-      padding: 15px; border-radius: 4px; font-size: 0.95rem; font-weight: 700;
-      font-family: 'Inter', sans-serif; cursor: pointer;
-      transition: background 0.2s, transform 0.15s; margin-top: 4px;
-      letter-spacing: 0.3px;
-    }
-    .form-submit:hover { background: var(--rust2); transform: translateY(-1px); }
-    .form-note { text-align: center; font-size: 0.73rem; color: rgba(255,255,255,0.4); margin-top: 12px; }
-    .form-success { display: none; text-align: center; padding: 40px 20px; }
-    .form-success .si { font-size: 3rem; margin-bottom: 14px; }
-    .form-success h4 { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: white; margin-bottom: 8px; }
-    .form-success p { color: rgba(255,255,255,0.6); font-size: 0.92rem; }
 
     /* FOOTER */
     footer { background: #0f1115; padding: 44px 5% 32px; }
@@ -610,9 +574,6 @@
 
       .why-grid { grid-template-columns: 1fr; }
 
-      .contact-inner { grid-template-columns: 1fr; gap: 40px; }
-      .contact-form-wrap { padding: 26px; }
-      .form-row { grid-template-columns: 1fr; }
 
       .footer-inner { grid-template-columns: 1fr; gap: 24px; }
 
@@ -626,10 +587,6 @@
       .featured-address { font-size: 1.4rem; }
       .logo-text { font-size: 1.05rem; }
       .logo-sub { font-size: 0.58rem; }
-    }
-
-    @media (max-width: 768px) {
-      .form-group input, .form-group textarea { font-size: 1rem; }
     }
 
     /* SCROLL TO TOP */
@@ -904,7 +861,7 @@
       </div>
     </div>
 
-    <p class="gallery-note">Want to see more? <a href="#contact" style="color: var(--rust); font-weight: 600;">Reach out</a> and we'll send a full portfolio of past projects.</p>
+    <p class="gallery-note">Want to see more? <a href="#contact" style="color: var(--rust); font-weight: 600;">Give us a call</a> and we'll show you a full portfolio of past projects.</p>
   </div>
 </section>
 
@@ -936,7 +893,7 @@
       <div class="why-card">
         <div class="why-num">04</div>
         <h3>One Conversation Away</h3>
-        <p>Call. Text. Email. We answer. No phone trees, no portals, no waiting three days for a return call.</p>
+        <p>Call or text. We answer. No phone trees, no portals, no waiting three days for a return call.</p>
       </div>
     </div>
   </div>
@@ -952,15 +909,8 @@
         <div class="contact-info-item">
           <div class="contact-info-icon">📞</div>
           <div>
-            <div style="font-weight:600">(515) 865-5270</div>
+            <div style="font-weight:600"><a href="tel:+15158655270" style="color:inherit">(515) 865-5270</a></div>
             <div style="font-size:0.82rem;opacity:0.55">Call or text — we pick up</div>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <div class="contact-info-icon">✉️</div>
-          <div>
-            <div style="font-weight:600">info@freedomconstructioniowa.net</div>
-            <div style="font-size:0.82rem;opacity:0.55">We reply within one business day</div>
           </div>
         </div>
         <div class="contact-info-item">
@@ -973,43 +923,6 @@
       </div>
     </div>
 
-    <div class="contact-form-wrap">
-      <h3>Send Us a Message</h3>
-      <p>We'll be in touch within one business day.</p>
-
-      <form id="contactForm" action="https://formspree.io/f/xeenpkzk" method="POST">
-        <div class="form-row">
-          <div class="form-group">
-            <label>First Name</label>
-            <input type="text" name="first_name" placeholder="Jane" required />
-          </div>
-          <div class="form-group">
-            <label>Last Name</label>
-            <input type="text" name="last_name" placeholder="Smith" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label>Email Address</label>
-          <input type="email" name="email" placeholder="jane@email.com" required />
-        </div>
-        <div class="form-group">
-          <label>Phone Number</label>
-          <input type="tel" name="phone" placeholder="(515) 555-0100" />
-        </div>
-        <div class="form-group">
-          <label>Your Inquiry</label>
-          <textarea name="message" placeholder="Tell us what you're thinking — roof, siding, deck, remodel, new build, whatever. Address, timeline, anything that helps." required></textarea>
-        </div>
-        <button type="submit" class="form-submit">Send Message →</button>
-        <div class="form-note">No spam, ever. <a href="privacy.html" style="color:inherit">How we use your details</a>.</div>
-      </form>
-
-      <div class="form-success" id="formSuccess">
-        <div class="si">🎉</div>
-        <h4>Got it — talk soon.</h4>
-        <p>Thanks for reaching out. We'll be in touch within one business day.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1039,7 +952,6 @@
     <div class="footer-col">
       <h5>Get In Touch</h5>
       <a href="tel:+15158655270">(515) 865-5270</a>
-      <a href="mailto:info@freedomconstructioniowa.net">info@freedomconstructioniowa.net</a>
       <span class="static">Ankeny, IA</span>
     </div>
   </div>
