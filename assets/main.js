@@ -1,3 +1,4 @@
+document.getElementById('yr').textContent = new Date().getFullYear();
   function toggleNav() {
     document.getElementById('navLinks').classList.toggle('open');
   }
